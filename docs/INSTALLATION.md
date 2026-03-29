@@ -6,7 +6,7 @@
 |---|---|---|
 | Python | 3.8+ | `python3 --version` |
 | pip | Latest | `pip3 --version` |
-| Google Chrome / Chromium | 88+ | Manifest V3 required |
+| Google Chrome / Chromium | 100+ | Manifest V3 required |
 | ffmpeg | Any recent | Required for merging video+audio streams |
 
 ### Installing ffmpeg
