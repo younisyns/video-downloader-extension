@@ -3,14 +3,7 @@
  * Handles UI interactions, messaging with background, and state management.
  */
 
-const QUALITY_OPTIONS = [
-  { value: 'best',  label: 'Best Quality' },
-  { value: '1080p', label: '1080p HD' },
-  { value: '720p',  label: '720p HD' },
-  { value: '480p',  label: '480p' },
-  { value: '360p',  label: '360p' },
-  { value: 'audio', label: 'Audio Only (MP3)' },
-];
+import { QUALITY_OPTIONS } from '../utils/constants.js';
 
 const PLATFORM_BADGE_CLASS = {
   youtube:     'badge-youtube',

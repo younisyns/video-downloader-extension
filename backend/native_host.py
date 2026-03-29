@@ -33,7 +33,7 @@ except ImportError as e:
 def read_message():
     """Read one native message from stdin. Returns parsed dict or raises EOFError."""
     raw_length = sys.stdin.buffer.read(4)
-    if len(raw_length) == 0:
+    if not raw_length:
         raise EOFError('stdin closed')
     message_length = struct.unpack('@I', raw_length)[0]
     if message_length == 0:

@@ -2,13 +2,7 @@
  * VideoGrab Pro – Options Page Script
  */
 
-const DEFAULT_SETTINGS = {
-  downloadDirectory:  '',
-  maxConcurrentDl:    3,
-  defaultQuality:     'best',
-  showFloatingButton: false,
-  theme:              'dark',
-};
+import { DEFAULT_SETTINGS } from '../utils/constants.js';
 
 // ── DOM refs ────────────────────────────────────────────────────────────────
 const $ = id => document.getElementById(id);

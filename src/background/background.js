@@ -161,7 +161,7 @@ async function startNativeDownload(item) {
     const resp = await sendNativeMessage(
       MESSAGE_TYPES.START_DOWNLOAD,
       { url, quality, outputDir, cookies },
-      0  // no timeout – download can take a long time; progress comes via push
+      3_600_000  // 1-hour timeout; downloads can take a long time
     );
 
     if (resp && resp.type === MESSAGE_TYPES.DOWNLOAD_COMPLETE) {
